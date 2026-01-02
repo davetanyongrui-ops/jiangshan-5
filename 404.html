@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - JiangShan.sg</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .error-page {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #f9f9f9, #e0e0e0);
+        }
+        .error-code {
+            font-size: 6rem;
+            font-weight: 700;
+            color: #D4AF37;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .error-message {
+            font-size: 2rem;
+            margin: 20px 0;
+            color: #3A3A3A;
+        }
+        .error-description {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="error-page">
+        <h1 class="error-code">404</h1>
+        <h2 class="error-message" data-key="error_message">Page Not Found</h2>
+        <p class="error-description" data-key="error_description">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+        <a href="index.html" class="btn btn-primary" data-key="error_button">Go to Homepage</a>
+    </div>
+
+    <script src="assets/js/language.js"></script>
+    <script>
+        // Set initial language based on localStorage or browser language
+        const storedLang = localStorage.getItem('preferredLanguage');
+        const browserLang = navigator.language || navigator.userLanguage;
+        let initialLang = 'en';
+        
+        if (storedLang) {
+            initialLang = storedLang;
+        } else if (browserLang) {
+            if (browserLang.includes('zh')) {
+                initialLang = 'zh';
+            }
+        }
+        
+        // Initialize language
+        updatePageLanguage(initialLang);
+    </script>
+</body>
+</html>

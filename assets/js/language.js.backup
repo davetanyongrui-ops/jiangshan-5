@@ -1,0 +1,507 @@
+// Language handling for JiangShan Website
+
+// Define language data
+const languageData = {
+    en: {
+        // Navigation
+        nav_home: "Home",
+        nav_about: "About Us",
+        nav_services: "Services",
+        nav_portfolio: "Portfolio",
+        nav_contact: "Contact Us",
+        logo_alt: "JiangShan Logo",
+        
+        // Hero Section
+        hero_title: "Build Mountains with Ginger, Stabilize the Nation",
+        hero_subtitle: "Cultivating Landscapes of Legacy",
+        hero_button: "Explore Our Work →",
+        
+        // Philosophy Highlights
+        philosophy_nature: "Nature",
+        philosophy_legacy: "Legacy",
+        philosophy_balance: "Balance",
+        philosophy_design: "Design",
+        
+        // Featured Product
+        product_title: "江山 - Ginger Mountain",
+        product_description: "Our signature miniature landscape that embodies the harmony between nature and design. Each piece is meticulously crafted to bring the essence of mountains into your living space.",
+        product_button: "Discover the Story of 江山",
+        product_image_alt: "江山 - Ginger Mountain miniature landscape"
+        
+        // Testimonial
+        testimonial_quote: "Bringing the harmony of nature into every home and office.",
+        testimonial_author: "- JiangShan Studio",
+        
+        // Footer
+        footer_quick_links: "Quick Links",
+        footer_follow_us: "Follow Us",
+        footer_rights: "All rights reserved.",
+        
+        // About Page
+        about_page_title: "About Us - JiangShan.sg",
+        about_hero_title: "Our Story",
+        about_intro_title: "The Essence of JiangShan",
+        about_intro_text: "Founded in Singapore, JiangShan.sg is a landscape studio that blends Eastern symbolism with modern design principles. Our approach integrates feng shui philosophy with contemporary aesthetics to create spaces that nurture both body and soul.",
+        about_intro_image_alt: "JiangShan Studio Interior",
+        ginger_mountain_title: "The Meaning of 江山 (JiangShan)",
+        ginger_mountain_text1: "The name '江山' (JiangShan) is a poetic representation of our design philosophy. '姜' (ginger) symbolizes warmth, vitality, and resilience, while '山' (mountain) represents stability, strength, and enduring beauty.",
+        ginger_mountain_text2: "Together, they form 'Ginger Mountain' - a metaphor for creating spaces that are both nurturing and enduring, bringing the calming presence of nature into modern living environments.",
+        ginger_mountain_image_alt: "Ginger Mountain Symbol",
+        feng_shui_title: "Cultural and Feng Shui Background",
+        feng_shui_text: "Our designs are deeply rooted in feng shui principles, which seek to harmonize individuals with their surrounding environment. We believe that well-designed spaces can enhance the flow of positive energy (qi) and contribute to overall well-being.",
+        feng_shui_principle1: "Harmony",
+        feng_shui_desc1: "Creating balance between natural elements and built environments",
+        feng_shui_principle2: "Flow",
+        feng_shui_desc2: "Ensuring smooth circulation of energy throughout spaces",
+        feng_shui_principle3: "Connection",
+        feng_shui_desc3: "Bridging traditional wisdom with contemporary living",
+        design_philosophy_title: "Design Philosophy",
+        design_philosophy_text: "We believe that interior landscapes should do more than just decorate spaces - they should transform them. Our approach combines artistic vision with horticultural expertise to create living installations that evolve over time.",
+        design_philosophy_quote: "Design is not just about aesthetics; it's about creating environments that support life, inspire creativity, and foster well-being.",
+        sustainability_title: "Sustainability and Innovation",
+        sustainability_text1: "Sustainability is at the core of everything we do. We source our plants responsibly, use eco-friendly materials, and implement smart irrigation systems that minimize water consumption.",
+        sustainability_text2: "Our innovative approach includes modular designs that can be easily maintained and updated, ensuring that our installations continue to thrive for years to come.",
+        sustainability_image_alt: "Sustainable Design Practices",
+        
+        // Services Page
+        services_page_title: "Our Services - JiangShan.sg",
+        services_hero_title: "Our Services",
+        services_intro_title: "Crafting Living Spaces",
+        services_intro_text: "We offer a comprehensive range of landscape design services tailored to meet the unique needs of residential and commercial clients.",
+        service1_title: "Interior Landscape Design",
+        service1_description: "Transform your indoor spaces with our custom landscape installations that bring the outdoors in.",
+        service1_detail1: "Green walls and vertical gardens",
+        service1_detail2: "Potted plant installations",
+        service1_detail3: "Zen corners and meditation spaces",
+        service2_title: "Corporate Greening Projects",
+        service2_description: "Enhance your workplace environment with our corporate greening solutions that promote wellness and productivity.",
+        service2_detail1: "Office and lobby greenery",
+        service2_detail2: "Wellness areas and biophilic design",
+        service2_detail3: "Living art installations",
+        service3_title: "江山 Gifting Series",
+        service3_description: "Thoughtful gifts that bring lasting beauty and positive energy to any space.",
+        service3_detail1: "Miniature landscapes for homes",
+        service3_detail2: "New homeowner gifts (BTO)",
+        service3_detail3: "Birthday and celebration gifts",
+        service3_detail4: "Corporate gifting solutions",
+        service4_title: "Feng Shui Consultation",
+        service4_description: "Expert guidance on creating harmonious spaces that align with feng shui principles.",
+        service4_detail1: "Layout planning and space optimization",
+        service4_detail2: "Symbolic design integration",
+        learn_more: "Learn More",
+        services_cta_title: "Ready to Transform Your Space?",
+        services_cta_text: "Contact us today to discuss how we can bring the beauty of nature into your environment.",
+        services_cta_button: "Get in Touch",
+        about_cta_title: "Discover Our Story",
+        about_cta_text: "Learn more about our philosophy and approach to landscape design.",
+        about_cta_button: "About JiangShan",
+        
+        // Portfolio Page
+        portfolio_page_title: "Portfolio - JiangShan.sg",
+        portfolio_hero_title: "Our Portfolio",
+        filter_all: "All",
+        filter_residential: "Residential",
+        filter_corporate: "Corporate",
+        filter_events: "Events",
+        filter_art: "Art Installations",
+        portfolio_item1_alt: "Residential Garden Design",
+        portfolio_item1_title: "Urban Oasis",
+        portfolio_item1_caption: "Residential garden transformation in Singapore",
+        portfolio_item2_alt: "Corporate Green Wall",
+        portfolio_item2_title: "Green Office",
+        portfolio_item2_caption: "Corporate lobby greening project",
+        portfolio_item3_alt: "Art Installation",
+        portfolio_item3_title: "Living Sculpture",
+        portfolio_item3_caption: "Interactive art installation",
+        portfolio_item4_alt: "Residential Interior",
+        portfolio_item4_title: "Mountain View",
+        portfolio_item4_caption: "Indoor landscape design",
+        portfolio_item5_alt: "Event Installation",
+        portfolio_item5_title: "Nature Pavilion",
+        portfolio_item5_caption: "Wedding event installation",
+        portfolio_item6_alt: "Corporate Space",
+        portfolio_item6_title: "Wellness Corner",
+        portfolio_item6_caption: "Employee relaxation area",
+        portfolio_cta_title: "Inspired by Our Work?",
+        portfolio_cta_text: "Let us create a unique landscape design for your space.",
+        portfolio_cta_button: "Start a Project",
+        
+        // Contact Page
+        contact_page_title: "Contact Us - JiangShan.sg",
+        contact_hero_title: "Get in Touch",
+        contact_form_title: "Send us a Message",
+        form_name_label: "Name",
+        form_email_label: "Email",
+        form_message_label: "Message",
+        form_submit_button: "Send Inquiry",
+        contact_info_title: "Contact Information",
+        info_address_title: "Registered Address",
+        info_address_value: "Singapore",
+        info_email_title: "Email",
+        info_email_value: "info@jiangshan.sg",
+        info_whatsapp_title: "WhatsApp",
+        info_whatsapp_value: "+65 1234 5678",
+        social_media_title: "Follow Us",
+        map_title: "Our Location",
+        map_placeholder_text: "Interactive map will be displayed here",
+        contact_cta_title: "Ready to Transform Your Space?",
+        contact_cta_text: "Contact us today to discuss how we can bring the beauty of nature into your environment.",
+        contact_cta_button: "Get in Touch"
+    },
+    zh: {
+        // Navigation
+        nav_home: "首页",
+        nav_about: "关于我们",
+        nav_services: "服务",
+        nav_portfolio: "作品集",
+        nav_contact: "联系我们",
+        logo_alt: "江山标志",
+        
+        // Hero Section
+        hero_title: "堆姜成山，稳住江山",
+        hero_subtitle: "培育传承的景观",
+        hero_button: "探索我们的作品 →",
+        
+        // Philosophy Highlights
+        philosophy_nature: "自然",
+        philosophy_legacy: "传承",
+        philosophy_balance: "平衡",
+        philosophy_design: "设计",
+        
+        // Featured Product
+        product_title: "江山 - Ginger Mountain",
+        product_description: "我们的标志性微型景观，体现了自然与设计之间的和谐。每一件作品都精心制作，将山的精髓带入您的生活空间。",
+        product_button: "发现江山的故事",
+        product_image_alt: "江山 - Ginger Mountain 微型景观",
+        
+        // Testimonial
+        testimonial_quote: "将自然的和谐带入每个家庭和办公室。",
+        testimonial_author: "- 江山工作室",
+        
+        // Footer
+        footer_quick_links: "快速链接",
+        footer_follow_us: "关注我们",
+        footer_rights: "版权所有。",
+        
+        // About Page
+        about_page_title: "关于我们 - JiangShan.sg",
+        about_hero_title: "我们的故事",
+        about_intro_title: "江山的精髓",
+        about_intro_text: "江山工作室成立于新加坡，是一家将东方象征主义与现代设计原则相结合的景观工作室。我们的方法将风水哲学与当代美学相结合，创造滋养身心的空间。",
+        about_intro_image_alt: "江山工作室内部",
+        ginger_mountain_title: "江山的含义",
+        ginger_mountain_text1: "'江山'这个名字是我们设计理念的诗意表达。'姜'（生姜）象征着温暖、活力和韧性，而'山'（山）代表稳定、力量和持久的美。",
+        ginger_mountain_text2: "它们共同形成了'江山'——一个隐喻，用于创造既滋养又持久的空间，将自然的宁静带入现代生活环境。",
+        ginger_mountain_image_alt: "江山标志",
+        feng_shui_title: "文化和风水背景",
+        feng_shui_text: "我们的设计深深植根于风水原则，寻求个人与周围环境的和谐。我们相信，精心设计的空间可以增强正能量（气）的流动，有助于整体健康。",
+        feng_shui_principle1: "和谐",
+        feng_shui_desc1: "在自然元素和建筑环境之间创造平衡",
+        feng_shui_principle2: "流动",
+        feng_shui_desc2: "确保能量在空间中的顺畅流通",
+        feng_shui_principle3: "连接",
+        feng_shui_desc3: "连接传统智慧与当代生活",
+        design_philosophy_title: "设计理念",
+        design_philosophy_text: "我们相信，室内景观应该做的不仅仅是装饰空间——它们应该改变空间。我们的方法将艺术视野与园艺专业知识相结合，创造随时间演变的活体装置。",
+        design_philosophy_quote: "设计不仅仅是美学；它是关于创造支持生活、激发创造力和促进健康福祉的环境。",
+        sustainability_title: "可持续性和创新",
+        sustainability_text1: "可持续性是我们所做一切的核心。我们负责任地采购植物，使用环保材料，并实施智能灌溉系统以最大限度地减少用水量。",
+        sustainability_text2: "我们的创新方法包括可以轻松维护和更新的模块化设计，确保我们的装置能够持续繁荣多年。",
+        sustainability_image_alt: "可持续设计实践",
+        
+        // Services Page
+        services_page_title: "我们的服务 - JiangShan.sg",
+        services_hero_title: "我们的服务",
+        services_intro_title: "打造生活空间",
+        services_intro_text: "我们提供全面的景观设计服务，量身定制以满足住宅和商业客户的独特需求。",
+        service1_title: "室内景观设计",
+        service1_description: "通过我们定制的景观装置，将户外环境带入室内空间。",
+        service1_detail1: "绿墙和垂直花园",
+        service1_detail2: "盆栽植物装置",
+        service1_detail3: "禅意角落和冥想空间",
+        service2_title: "企业绿化项目",
+        service2_description: "通过我们的企业绿化解决方案，提升您的工作环境，促进健康和生产力。",
+        service2_detail1: "办公室和大堂绿化",
+        service2_detail2: "健康区域和亲生物设计",
+        service2_detail3: "活体艺术装置",
+        service3_title: "江山礼品系列",
+        service3_description: "贴心的礼物，为任何空间带来持久的美丽和正能量。",
+        service3_detail1: "家庭微型景观",
+        service3_detail2: "新房主礼物（BTO）",
+        service3_detail3: "生日和庆祝礼物",
+        service3_detail4: "企业礼品解决方案",
+        service4_title: "风水咨询",
+        service4_description: "专业指导，创造符合风水原则的和谐空间。",
+        service4_detail1: "布局规划和空间优化",
+        service4_detail2: "象征性设计整合",
+        learn_more: "了解更多",
+        services_cta_title: "准备好改造您的空间了吗？",
+        services_cta_text: "立即联系我们，讨论我们如何将自然之美带入您的环境。",
+        services_cta_button: "取得联系",
+        about_cta_title: "发现我们的故事",
+        about_cta_text: "了解更多关于我们哲学和景观设计方法的信息。",
+        about_cta_button: "关于江山",
+        
+        // Portfolio Page
+        portfolio_page_title: "作品集 - JiangShan.sg",
+        portfolio_hero_title: "我们的作品集",
+        filter_all: "全部",
+        filter_residential: "住宅",
+        filter_corporate: "企业",
+        filter_events: "活动",
+        filter_art: "艺术装置",
+        portfolio_item1_alt: "住宅花园设计",
+        portfolio_item1_title: "都市绿洲",
+        portfolio_item1_caption: "新加坡住宅花园改造",
+        portfolio_item2_alt: "企业绿墙",
+        portfolio_item2_title: "绿色办公室",
+        portfolio_item2_caption: "企业大堂绿化项目",
+        portfolio_item3_alt: "艺术装置",
+        portfolio_item3_title: "活体雕塑",
+        portfolio_item3_caption: "互动艺术装置",
+        portfolio_item4_alt: "住宅内部",
+        portfolio_item4_title: "山景",
+        portfolio_item4_caption: "室内景观设计",
+        portfolio_item5_alt: "活动装置",
+        portfolio_item5_title: "自然亭",
+        portfolio_item5_caption: "婚礼活动装置",
+        portfolio_item6_alt: "企业空间",
+        portfolio_item6_title: "健康角落",
+        portfolio_item6_caption: "员工放松区",
+        portfolio_cta_title: "被我们的作品启发了吗？",
+        portfolio_cta_text: "让我们为您的空间创造独特的景观设计。",
+        portfolio_cta_button: "开始项目",
+        
+        // Contact Page
+        contact_page_title: "联系我们 - JiangShan.sg",
+        contact_hero_title: "取得联系",
+        contact_form_title: "给我们留言",
+        form_name_label: "姓名",
+        form_email_label: "电子邮件",
+        form_message_label: "信息",
+        form_submit_button: "发送咨询",
+        contact_info_title: "联系信息",
+        info_address_title: "注册地址",
+        info_address_value: "新加坡",
+        info_email_title: "电子邮件",
+        info_email_value: "info@jiangshan.sg",
+        info_whatsapp_title: "WhatsApp",
+        info_whatsapp_value: "+65 1234 5678",
+        social_media_title: "关注我们",
+        map_title: "我们的位置",
+        map_placeholder_text: "互动地图将显示在这里",
+        contact_cta_title: "准备好改造您的空间了吗？",
+        contact_cta_text: "立即联系我们，讨论我们如何将自然之美带入您的环境。",
+        contact_cta_button: "取得联系"
+    },
+    id: {
+        // Navigation
+        nav_home: "Beranda",
+        nav_about: "Tentang Kami",
+        nav_services: "Layanan",
+        nav_portfolio: "Portofolio",
+        nav_contact: "Kontak",
+        logo_alt: "Logo JiangShan",
+        
+        // Hero Section
+        hero_title: "Buat Gunung dengan Jahe, Stabilkan Negara",
+        hero_subtitle: "Mengembangkan Lanskap Warisan",
+        hero_button: "Jelajahi Karya Kami →",
+        
+        // Philosophy Highlights
+        philosophy_nature: "Alam",
+        philosophy_legacy: "Warisan",
+        philosophy_balance: "Keseimbangan",
+        philosophy_design: "Desain",
+        
+        // Featured Product
+        product_title: "江山 - Ginger Mountain",
+        product_description: "Lanskap miniatur signature kami yang menggambarkan harmoni antara alam dan desain. Setiap bagian dibuat dengan cermat untuk membawa esensi pegunungan ke dalam ruang hidup Anda.",
+        product_button: "Temukan Kisah 江山",
+        product_image_alt: "江山 - Lanskap miniatur Ginger Mountain",
+        
+        // Testimonial
+        testimonial_quote: "Membawa harmoni alam ke setiap rumah dan kantor.",
+        testimonial_author: "- JiangShan Studio",
+        
+        // Footer
+        footer_quick_links: "Tautan Cepat",
+        footer_follow_us: "Ikuti Kami",
+        footer_rights: "Hak cipta dilindungi.",
+        
+        // About Page
+        about_page_title: "Tentang Kami - JiangShan.sg",
+        about_hero_title: "Kisah Kami",
+        about_intro_title: "Esensi JiangShan",
+        about_intro_text: "Didirikan di Singapura, JiangShan.sg adalah studio lanskap yang menggabungkan simbolisme Timur dengan prinsip desain modern. Pendekatan kami mengintegrasikan filosofi feng shui dengan estetika kontemporer untuk menciptakan ruang yang menyehatkan jiwa dan raga.",
+        about_intro_image_alt: "Interior JiangShan Studio",
+        ginger_mountain_title: "Makna 江山 (JiangShan)",
+        ginger_mountain_text1: "Nama '江山' (JiangShan) adalah representasi puitis dari filosofi desain kami. '姜' (jahe) melambangkan kehangatan, vitalitas, dan ketahanan, sedangkan '山' (gunung) mewakili stabilitas, kekuatan, dan keindahan yang abadi.",
+        ginger_mountain_text2: "Bersama-sama, mereka membentuk 'Ginger Mountain' - metafora untuk menciptakan ruang yang menyehatkan dan tahan lama, membawa kehadiran menenangkan alam ke dalam lingkungan hidup modern.",
+        ginger_mountain_image_alt: "Simbol Ginger Mountain",
+        feng_shui_title: "Latar Belakang Budaya dan Feng Shui",
+        feng_shui_text: "Desain kami sangat berakar pada prinsip feng shui, yang berusaha menyelaraskan individu dengan lingkungan sekitarnya. Kami percaya bahwa ruang yang dirancang dengan baik dapat meningkatkan aliran energi positif (qi) dan berkontribusi pada kesejahteraan secara keseluruhan.",
+        feng_shui_principle1: "Harmoni",
+        feng_shui_desc1: "Menciptakan keseimbangan antara elemen alami dan lingkungan buatan",
+        feng_shui_principle2: "Aliran",
+        feng_shui_desc2: "Memastikan sirkulasi energi yang lancar di seluruh ruang",
+        feng_shui_principle3: "Koneksi",
+        feng_shui_desc3: "Menghubungkan kebijaksanaan tradisional dengan kehidupan kontemporer",
+        design_philosophy_title: "Filosofi Desain",
+        design_philosophy_text: "Kami percaya bahwa lanskap interior harus melakukan lebih dari sekadar mendekorasi ruang - mereka harus mentransformasinya. Pendekatan kami menggabungkan visi artistik dengan keahlian hortikultura untuk menciptakan instalasi hidup yang berkembang seiring waktu.",
+        design_philosophy_quote: "Desain bukan hanya tentang estetika; ini tentang menciptakan lingkungan yang mendukung kehidupan, menginspirasi kreativitas, dan mendorong kesejahteraan.",
+        sustainability_title: "Keberlanjutan dan Inovasi",
+        sustainability_text1: "Keberlanjutan adalah inti dari segala yang kami lakukan. Kami memperoleh tanaman kami secara bertanggung jawab, menggunakan bahan ramah lingkungan, dan menerapkan sistem irigasi cerdas yang meminimalkan konsumsi air.",
+        sustainability_text2: "Pendekatan inovatif kami meliputi desain modular yang dapat dengan mudah dipelihara dan diperbarui, memastikan bahwa instalasi kami terus berkembang selama bertahun-tahun.",
+        sustainability_image_alt: "Praktik Desain Berkelanjutan",
+        
+        // Services Page
+        services_page_title: "Layanan Kami - JiangShan.sg",
+        services_hero_title: "Layanan Kami",
+        services_intro_title: "Menciptakan Ruang Hidup",
+        services_intro_text: "Kami menawarkan berbagai layanan desain lanskap yang komprehensif yang disesuaikan untuk memenuhi kebutuhan unik klien residensial dan komersial.",
+        service1_title: "Desain Lanskap Interior",
+        service1_description: "Transformasikan ruang dalam Anda dengan instalasi lanskap kustom kami yang membawa luar ruangan ke dalam.",
+        service1_detail1: "Dinding hijau dan taman vertikal",
+        service1_detail2: "Instalasi tanaman dalam pot",
+        service1_detail3: "Sudut zen dan ruang meditasi",
+        service2_title: "Proyek Penghijauan Korporat",
+        service2_description: "Tingkatkan lingkungan tempat kerja Anda dengan solusi penghijauan korporat kami yang mempromosikan kesejahteraan dan produktivitas.",
+        service2_detail1: "Penghijauan kantor dan lobi",
+        service2_detail2: "Area kesejahteraan dan desain biofilik",
+        service2_detail3: "Instalasi seni hidup",
+        service3_title: "Seri Hadiah 江山",
+        service3_description: "Hadiah yang dipikirkan dengan matang yang membawa keindahan tahan lama dan energi positif ke ruang mana pun.",
+        service3_detail1: "Lanskap miniatur untuk rumah",
+        service3_detail2: "Hadiah pemilik rumah baru (BTO)",
+        service3_detail3: "Hadiah ulang tahun dan perayaan",
+        service3_detail4: "Solusi hadiah korporat",
+        service4_title: "Konsultasi Feng Shui",
+        service4_description: "Panduan ahli dalam menciptakan ruang harmonis yang selaras dengan prinsip feng shui.",
+        service4_detail1: "Perencanaan tata letak dan optimalisasi ruang",
+        service4_detail2: "Integrasi desain simbolis",
+        learn_more: "Pelajari Lebih Lanjut",
+        services_cta_title: "Siap Mengubah Ruang Anda?",
+        services_cta_text: "Hubungi kami hari ini untuk mendiskusikan bagaimana kami dapat membawa keindahan alam ke lingkungan Anda.",
+        services_cta_button: "Hubungi Kami",
+        about_cta_title: "Temukan Cerita Kami",
+        about_cta_text: "Pelajari lebih lanjut tentang filosofi dan pendekatan kami terhadap desain lanskap.",
+        about_cta_button: "Tentang JiangShan",
+        
+        // Portfolio Page
+        portfolio_page_title: "Portofolio - JiangShan.sg",
+        portfolio_hero_title: "Portofolio Kami",
+        filter_all: "Semua",
+        filter_residential: "Residensial",
+        filter_corporate: "Korporat",
+        filter_events: "Acara",
+        filter_art: "Instalasi Seni",
+        portfolio_item1_alt: "Desain Taman Residensial",
+        portfolio_item1_title: "Oasis Perkotaan",
+        portfolio_item1_caption: "Transformasi taman residensial di Singapura",
+        portfolio_item2_alt: "Dinding Hijau Korporat",
+        portfolio_item2_title: "Kantor Hijau",
+        portfolio_item2_caption: "Proyek penghijauan lobi korporat",
+        portfolio_item3_alt: "Instalasi Seni",
+        portfolio_item3_title: "Patung Hidup",
+        portfolio_item3_caption: "Instalasi seni interaktif",
+        portfolio_item4_alt: "Interior Residensial",
+        portfolio_item4_title: "Pemandangan Gunung",
+        portfolio_item4_caption: "Desain lanskap interior",
+        portfolio_item5_alt: "Instalasi Acara",
+        portfolio_item5_title: "Pavilion Alam",
+        portfolio_item5_caption: "Instalasi acara pernikahan",
+        portfolio_item6_alt: "Ruang Korporat",
+        portfolio_item6_title: "Sudut Kesejahteraan",
+        portfolio_item6_caption: "Area relaksasi karyawan",
+        portfolio_cta_title: "Terinspirasi oleh Karya Kami?",
+        portfolio_cta_text: "Biarkan kami menciptakan desain lanskap unik untuk ruang Anda.",
+        portfolio_cta_button: "Mulai Proyek",
+        
+        // Contact Page
+        contact_page_title: "Hubungi Kami - JiangShan.sg",
+        contact_hero_title: "Hubungi Kami",
+        contact_form_title: "Kirimkan Pesan",
+        form_name_label: "Nama",
+        form_email_label: "Email",
+        form_message_label: "Pesan",
+        form_submit_button: "Kirim Permintaan",
+        contact_info_title: "Informasi Kontak",
+        info_address_title: "Alamat",
+        info_address_value: "Singapura",
+        info_email_title: "Email",
+        info_email_value: "info@jiangshan.sg",
+        info_whatsapp_title: "WhatsApp",
+        info_whatsapp_value: "+65 1234 5678",
+        social_media_title: "Ikuti Kami",
+        map_title: "Lokasi Kami",
+        map_placeholder_text: "Peta interaktif akan ditampilkan di sini",
+        contact_cta_title: "Siap Mengubah Ruang Anda?",
+        contact_cta_text: "Hubungi kami hari ini untuk mendiskusikan bagaimana kami dapat membawa keindahan alam ke lingkungan Anda.",
+        contact_cta_button: "Hubungi Kami"
+    }
+};
+
+// Function to update page language
+function updatePageLanguage(lang) {
+    // Get all elements with data-key attribute
+    const elements = document.querySelectorAll('[data-key]');
+    
+    // Update each element with the corresponding translation
+    elements.forEach(element => {
+        const key = element.getAttribute('data-key');
+        if (languageData[lang] && languageData[lang][key]) {
+            // Check element type to determine how to update content
+            if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                if (element.getAttribute('placeholder')) {
+                    element.setAttribute('placeholder', languageData[lang][key]);
+                } else {
+                    element.value = languageData[lang][key];
+                }
+            } else if (element.tagName === 'IMG') {
+                element.setAttribute('alt', languageData[lang][key]);
+            } else {
+                element.textContent = languageData[lang][key];
+            }
+        }
+    });
+    
+    // Update the page title if it has a data-key
+    const titleElement = document.querySelector('title[data-key]');
+    if (titleElement) {
+        const titleKey = titleElement.getAttribute('data-key');
+        if (languageData[lang] && languageData[lang][titleKey]) {
+            titleElement.textContent = languageData[lang][titleKey];
+        }
+    }
+    
+    // Add language-specific classes to hero elements
+    const heroTitle = document.querySelector('.hero-title');
+    const heroSubtitle = document.querySelector('.hero-subtitle');
+    
+    // Remove any existing language classes
+    if (heroTitle) {
+        heroTitle.classList.remove('chinese-text', 'english-text', 'indonesian-text');
+        heroTitle.classList.add(lang + '-text');
+    }
+    
+    if (heroSubtitle) {
+        heroSubtitle.classList.remove('chinese-text', 'english-text', 'indonesian-text');
+        heroSubtitle.classList.add(lang + '-text');
+    }
+}
+
+// Make the function available globally
+window.updatePageLanguage = updatePageLanguage;
+
+// Initialize language on page load
+document.addEventListener('DOMContentLoaded', function() {
+    // Get stored language or default to English
+    const storedLang = localStorage.getItem('preferredLanguage') || 'en';
+    updatePageLanguage(storedLang);
+});
+
+// Export for use in other modules if needed
+if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { languageData, updatePageLanguage };
+}

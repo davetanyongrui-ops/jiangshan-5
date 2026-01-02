@@ -1,0 +1,343 @@
+/* Custom styles for enhanced About Us page sections */
+
+/* Story of 堆姜成山稳坐江山 section */
+.story-section {
+  position: relative;
+  background: linear-gradient(rgba(249, 249, 249, 0.9), rgba(249, 249, 249, 0.9)), 
+              url('../images/Jiangshan(2.1).png') no-repeat center center/cover;
+  border-radius: 10px;
+  padding: calc(var(--spacing-lg) * 1.5) var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  box-shadow: var(--shadow-medium);
+}
+
+.story-section h2 {
+  color: var(--charcoal-gray);
+  text-align: center;
+  position: relative;
+  padding-bottom: var(--spacing-sm);
+  font-family: var(--chinese-font);
+}
+
+.story-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: var(--gold);
+}
+
+.story-section p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: var(--spacing-sm);
+  text-align: justify;
+}
+
+.story-intro {
+  background: rgba(212, 175, 55, 0.1);
+  border-left: 3px solid var(--gold);
+  padding: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+  border-radius: 0 8px 8px 0;
+}
+
+.story-block {
+  margin-bottom: var(--spacing-lg);
+  padding: var(--spacing-sm) 0;
+}
+
+.story-block h3 {
+  color: var(--charcoal-gray);
+  margin-bottom: var(--spacing-sm);
+  padding-bottom: var(--spacing-xs);
+  border-bottom: 1px dashed rgba(212, 175, 55, 0.3);
+  font-family: var(--chinese-font);
+}
+
+.story-dialogue {
+  background: rgba(46, 139, 87, 0.05);
+  border-left: 3px solid var(--emerald-green);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  margin: var(--spacing-sm) 0;
+  border-radius: 0 8px 8px 0;
+  font-style: italic;
+}
+
+.story-conclusion {
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-md);
+  border-top: 2px solid rgba(212, 175, 55, 0.2);
+}
+
+.story-quote {
+  background: rgba(249, 249, 249, 0.8);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 10px;
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+  box-shadow: var(--shadow-light);
+}
+
+.story-quote blockquote {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin: var(--spacing-sm) 0;
+  padding: var(--spacing-sm);
+  border-left: 3px solid var(--gold);
+  background: rgba(212, 175, 55, 0.03);
+  border-radius: 0 5px 5px 0;
+}
+
+.story-highlight {
+  font-weight: 600;
+  color: var(--emerald-green);
+}
+
+.story-section em {
+  color: var(--gold);
+  font-weight: 500;
+}
+
+/* Spirituality of Ginger section */
+.spirituality-section {
+  background: linear-gradient(135deg, rgba(46, 139, 87, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
+  border-radius: 15px;
+  padding: calc(var(--spacing-lg) * 1.5) var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.spirituality-section::before {
+  content: "";
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+  z-index: 0;
+}
+
+.spirituality-section::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  left: -80px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(46, 139, 87, 0.1) 0%, transparent 70%);
+  z-index: 0;
+}
+
+.spirituality-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+.spirituality-section h2, 
+.spirituality-section h3 {
+  color: var(--charcoal-gray);
+  text-align: center;
+}
+
+.spirituality-section h2::after,
+.spirituality-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background-color: var(--gold);
+}
+
+.fire-element {
+  color: #D4AF37;
+  font-weight: 600;
+}
+
+.wealth-element {
+  color: #2E8B57;
+  font-weight: 600;
+}
+
+/* Jiangshan - The Living Empire section */
+.empire-section {
+  position: relative;
+  background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)), 
+              url('../images/Jiangshan(3.1).jpg') no-repeat center center/cover;
+  border-radius: 10px;
+  padding: calc(var(--spacing-lg) * 1.5) var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  box-shadow: var(--shadow-heavy);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.empire-section h2 {
+  color: var(--charcoal-gray);
+  text-align: center;
+  position: relative;
+  padding-bottom: var(--spacing-sm);
+}
+
+.empire-section h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background-color: var(--gold);
+}
+
+.empire-quote {
+  font-style: italic;
+  text-align: center;
+  font-size: 1.2rem;
+  color: var(--charcoal-gray);
+  margin: var(--spacing-md) 0;
+  padding: var(--spacing-md);
+  border-left: 3px solid var(--gold);
+  background: rgba(212, 175, 55, 0.05);
+  border-radius: 0 10px 10px 0;
+}
+
+/* King of Ginger section */
+.king-section {
+  background: linear-gradient(135deg, rgba(240, 240, 240, 0.9) 0%, rgba(255, 255, 255, 0.9) 100%);
+  border-radius: 15px;
+  padding: calc(var(--spacing-lg) * 1.5) var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  position: relative;
+  border: 1px solid rgba(46, 139, 87, 0.1);
+}
+
+.king-section h2, 
+.king-section h3 {
+  color: var(--charcoal-gray);
+  position: relative;
+  padding-bottom: var(--spacing-sm);
+}
+
+.king-section h2::after,
+.king-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: var(--gold);
+}
+
+.king-section h2 {
+  text-align: center;
+}
+
+.king-section h2::after {
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--spacing-md);
+  margin: var(--spacing-md) 0;
+}
+
+.benefit-card {
+  background: white;
+  border-radius: 10px;
+  padding: var(--spacing-sm);
+  box-shadow: var(--shadow-light);
+  border-left: 3px solid var(--gold);
+  transition: transform var(--transition-medium), box-shadow var(--transition-medium);
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-medium);
+}
+
+.benefit-card h4 {
+  color: var(--gold);
+  margin-bottom: var(--spacing-xs);
+}
+
+/* Decorative elements */
+.decoration-divider {
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  margin: var(--spacing-lg) 0;
+  position: relative;
+}
+
+.decoration-divider::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 0 var(--spacing-sm);
+  color: var(--gold);
+  font-size: 1.2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .story-section,
+  .spirituality-section,
+  .empire-section,
+  .king-section {
+    padding: var(--spacing-lg) var(--spacing-sm);
+  }
+  
+  .story-section h2,
+  .spirituality-section h2,
+  .empire-section h2,
+  .king-section h2 {
+    font-size: 1.8rem;
+  }
+  
+  .story-section p,
+  .empire-section p {
+    font-size: 1rem;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .story-section,
+  .spirituality-section,
+  .empire-section,
+  .king-section {
+    padding: var(--spacing-md) var(--spacing-xs);
+  }
+  
+  .story-section h2,
+  .spirituality-section h2,
+  .empire-section h2,
+  .king-section h2 {
+    font-size: 1.5rem;
+  }
+  
+  .empire-quote {
+    font-size: 1rem;
+    padding: var(--spacing-sm);
+  }
+}

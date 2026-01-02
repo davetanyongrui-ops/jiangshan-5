@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Language Data</title>
+</head>
+<body>
+    <h1>Testing Chinese Hero Section</h1>
+    <div id="output"></div>
+    
+    <script src="assets/js/language.js"></script>
+    <script>
+        const output = document.getElementById('output');
+        output.innerHTML = `
+            <h2>English Hero:</h2>
+            <p><strong>Title:</strong> ${languageData.en.hero_title}</p>
+            <p><strong>Subtitle:</strong> ${languageData.en.hero_subtitle}</p>
+            <p><strong>Button:</strong> ${languageData.en.hero_button}</p>
+            
+            <h2>Chinese Hero:</h2>
+            <p><strong>Title:</strong> ${languageData.zh.hero_title}</p>
+            <p><strong>Subtitle:</strong> ${languageData.zh.hero_subtitle}</p>
+            <p><strong>Button:</strong> ${languageData.zh.hero_button}</p>
+        `;
+    </script>
+</body>
+</html>
